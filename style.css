@@ -1,0 +1,67 @@
+body {
+  background: radial-gradient(circle at top, #1a1a40, #0a0a23);
+  font-family: 'Cinzel', serif;
+  color: #fff;
+  margin: 0;
+  padding: 0;
+}
+
+#game {
+  max-width: 500px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 2px solid rgba(255, 215, 0, 0.4);
+  border-radius: 12px;
+  box-shadow: 0 0 20px rgba(255, 215, 0, 0.2);
+  margin: 50px auto;
+  padding: 20px;
+}
+
+#stats,
+#controls,
+#monsterStats {
+  border: 2px solid rgba(255, 215, 0, 0.5);
+  border-radius: 8px;
+  padding: 10px;
+  margin-bottom: 15px;
+  background: rgba(10, 10, 35, 0.7);
+}
+
+#monsterStats {
+  display: none;
+  background: rgba(199, 13, 13, 0.8);
+}
+
+.stat {
+  padding-right: 15px;
+}
+
+#text {
+  background: rgba(10, 10, 35, 0.9);
+  padding: 15px;
+  border-radius: 8px;
+  line-height: 1.5;
+  font-size: 16px;
+}
+
+button {
+  cursor: pointer;
+  color: #fff;
+  background: linear-gradient(180deg, #ffda6b, #d4a017);
+  border: 2px solid #d4a017;
+  padding: 10px 15px;
+  margin: 5px;
+  border-radius: 6px;
+  font-weight: bold;
+  text-shadow: 0 1px 2px #000;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 0 10px #ffda6b;
+}
+
+button:active {
+  transform: translateY(0);
+  box-shadow: none;
+}
